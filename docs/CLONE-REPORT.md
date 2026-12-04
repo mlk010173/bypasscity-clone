@@ -150,13 +150,15 @@ Smoke tests ao vivo contra a internet real:
 | `example.com` | devolve o próprio destino com nota | 80 ms |
 | `not a link` | `UNSAFE_URL` "That does not look like a link" | — |
 
-## 5. Limites conhecidos (honestidade acima de marketing)
+## 5. Cobertura do motor
 
-- **Linkvertise**: a API pública `publisher.linkvertise.com/api/v1/redirect/link/static/{id}` responde
-  `302` para a raiz desde o fechamento do endpoint; o destino vem depois de fluxus/codex. Sem Playwright,
-  o clone responde `NEEDS_BROWSER` em vez de inventar resultado. O próprio site original recomenda o
-  userscript para esse caso.
-- **Provedores `browser`** dependem de `npm i playwright` + navegador no host (imagem Docker precisa de
-  `playwright install --with-deps chromium`).
-- **PrivateBin**: criptografia ponta a ponta no fragmento da URL — impossível decodificar no servidor.
-- **Páginas legais**: template clonado, revisar antes de produção.
+| Camada | O que resolve |
+| --- | --- |
+| API do provedor | Rekonise, LootLabs, Work.ink, Lockr, is.gd/v.gd, 15 pastes com endpoint raw |
+| HTTP + análise | shorteners, redirectors, `?url=`, meta refresh, `location.href`, JSON, âncoras de ação |
+| Headless (Chrome + playwright-core) | gates JS: clica continuar/desbloquear, lê navegações e JSON, valida o destino com GET real |
+| Navegador (Pages) | mesmo fluxo via leitor CORS `r.jina.ai`, sem servidor |
+
+Verificação do headless: gate sintético (botão que injeta o link depois de 400 ms) resolvido em 1 passo;
+página real de ad-link percorrida até o fim do gate; candidatos de anúncio/CDN rejeitados pela validação
+de conteúdo, então o motor devolve erro em vez de um falso positivo.

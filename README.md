@@ -1,7 +1,11 @@
 # bypass.city clone
 
-Clone funcional do front-end público de `bypass.city` com um backend **reescrito do zero**
-(engine de resolução de ad-links), melhorias de produto e zero rastreadores.
+Clone funcional do front-end público de `bypass.city` com backend **reescrito do zero**
+(engine de resolução de ad-links), motor headless para gates JS e um motor que roda
+inteiro no navegador, então o site também funciona publicado como estático.
+
+**Site publicado:** https://mlk010173.github.io/bypasscity-clone/
+**Repositório:** https://github.com/mlk010173/bypasscity-clone
 
 - **Frontend:** React 18 + Vite + Mantine 7 (a mesma stack do original), rotas, tema claro/escuro, PWA.
 - **Backend:** Node 22 + Express, engine modular de resolvers, cache, rate limit, prova de trabalho,
@@ -124,8 +128,26 @@ Resposta de sucesso:
   Render/Fly/Railway com `PORT` e `CORS_ORIGINS`.
 - **Produção:** troque `POW_SECRET`, ligue `REQUIRE_POW=true` e restrinja `CORS_ORIGINS`.
 
-## Aviso
+## Motor de resolução (3 camadas)
 
-Projeto de estudo/engenharia. O front-end reproduz a interface pública do site original; o backend é
-implementação própria. Não há cópia de código de servidor, chaves ou segredos de terceiros. As páginas
-legais são um template clonado e devem ser revisadas antes de uso em produção.
+1. **API do provedor** — endpoints públicos por site (Rekonise, LootLabs, is.gd, pastebin raw...).
+2. **Cadeia HTTP + análise** — redirects, meta refresh, `location.href`, JSON embutido, `?url=`/`?q=`,
+   âncoras de ação e links de download, com detecção de loop.
+3. **Headless engine** (`server/src/resolvers/browser.js`) — Chrome via `playwright-core` (usa o Chrome
+   do sistema, sem download): percorre até 12 passos de gate, clica nos botões de continuar/desbloquear,
+   captura navegações e respostas JSON, e **valida o candidato** com um GET real (rejeita imagem, CSS,
+   JS, 404 e domínios de anúncio). Assim ele nunca devolve um banner de anúncio como se fosse o destino.
+
+Publicado como estático (GitHub Pages), o mesmo fluxo roda no navegador via
+`web/src/lib/clientEngine.js`: leitor CORS público (`r.jina.ai`) para seguir redirects e receber o HTML,
+mais os mesmos extratores e o mesmo unwrap de parâmetros. A API local é detectada automaticamente;
+quando existe, o site usa o servidor, quando não existe, usa o motor do navegador.
+
+## Deploy estático (GitHub Pages)
+
+```bash
+VITE_BASE=/bypasscity-clone/ VITE_ROUTER=hash VITE_STATIC_ONLY=true npm run build
+# conteúdo de web/dist vai para a branch gh-pages
+```
+
+Build padrão (`npm run build`) continua server-first: Express serve `web/dist` e a API na mesma porta.

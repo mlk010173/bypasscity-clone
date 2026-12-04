@@ -5,7 +5,7 @@ import { IconCircleCheck, IconSearch } from '@tabler/icons-react';
 import providers from '../lib/providers.json';
 
 const TIER_COLOR = { server: 'teal', direct: 'blue', browser: 'orange', unsupported: 'gray' };
-const TIER_LABEL = { server: 'server', direct: 'direct', browser: 'browser', unsupported: 'soon' };
+const TIER_LABEL = { server: 'server', direct: 'direct', browser: 'engine', unsupported: 'soon' };
 
 export default function Supported() {
   const [query, setQuery] = useState('');
@@ -33,7 +33,7 @@ export default function Supported() {
         <Group gap="xs" mt="sm">
           <Badge variant="light" color="teal">{counts.server || 0} server-side</Badge>
           <Badge variant="light" color="blue">{counts.direct || 0} direct redirects</Badge>
-          <Badge variant="light" color="orange">{counts.browser || 0} need the browser engine</Badge>
+          <Badge variant="light" color="orange">{counts.browser || 0} headless engine</Badge>
           <Badge variant="light" color="gray">{providers.length} total</Badge>
         </Group>
       </div>

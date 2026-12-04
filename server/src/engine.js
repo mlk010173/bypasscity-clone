@@ -16,6 +16,19 @@ export class BypassError extends Error {
   constructor(message, code = 'BYPASS_FAILED', status = 422) { super(message); this.code = code; this.status = status; }
 }
 
+
+const GATE_DOMAINS = /(linkvertise|link-hub\.net|link-target\.net|link-center\.net|link-to\.net|direct-link\.net|up-to-down\.net|file-upload\.net|work\.ink|loot-link|lootlinks|sub2unlock|sub2get|rekonise|adfoc|shorte\.st|exe\.io|cuty\.io|boost\.ink|mboost\.me|letsboost|socialwolvez|linkunlocker|link2unlock|vplink|shrinkme|quickgate|linkgec)/i;
+
+function isProviderHost(candidate, provider) {
+  try {
+    const host = new URL(candidate).hostname.replace(/^www\./, '');
+    if (GATE_DOMAINS.test(host)) return true;
+    return (provider.domains || []).some((domain) => host === domain || host.endsWith(`.${domain}`));
+  } catch {
+    return false;
+  }
+}
+
 export class BypassEngine {
   constructor({ cache = new TtlCache({ ttlMs: config.cacheTtlMs, max: config.cacheMax }) } = {}) {
     this.cache = cache;
@@ -76,9 +89,21 @@ export class BypassEngine {
       }
     }
 
+    // 2b. wrappers that carry the destination in the query string
+    const WRAPPER_KEYS = ['url', 'q', 'u', 'target', 'dest', 'destination', 'redirect', 'redirect_url', 'to', 'link', 'goto', 'out'];
+    for (const key of WRAPPER_KEYS) {
+      const value = url.searchParams.get(key);
+      if (!value || !/^https?:\/\//i.test(value)) continue;
+      if (value === url.toString()) continue;
+      emit('extract', `Destination unwrapped from the ?${key}= parameter`);
+      hops.push({ from: url.toString(), to: value, status: 'param' });
+      return finish(await this.finalize(value, { emit, hops }));
+    }
+
     // 3. Generic redirect + page analysis chain
     let current = url.toString();
     let lastBody = '';
+    const visited = new Set([url.toString()]);
     for (let hop = 0; hop < config.maxHops; hop++) {
       let res;
       try {
@@ -91,6 +116,8 @@ export class BypassEngine {
       if (res.status >= 300 && res.status < 400 && res.location) {
         const next = absolutize(res.location, current);
         if (!next) break;
+        if (visited.has(next)) { emit('redirect', 'Loop detected, stopping the chain'); break; }
+        visited.add(next);
         hops.push({ from: current, to: next, status: res.status });
         emit('redirect', `${res.status} → ${new URL(next).hostname}`, { status: res.status });
         current = next;
@@ -129,7 +156,9 @@ export class BypassEngine {
         return finish(paste);
       } catch { /* fall through to page content */ }
     }
-    if (current !== url.toString()) {
+    // a bounce back onto the provider's own gate is not a destination
+    const backOnProvider = provider && isProviderHost(current, provider);
+    if (current !== url.toString() && !backOnProvider) {
       emit('done', `Resolved to ${new URL(current).hostname}`);
       return finish({ type: 'link', url: current, destination: current, provider: provider?.name || new URL(current).hostname });
     }
@@ -142,7 +171,8 @@ export class BypassEngine {
         hops.push({ from: url.toString(), to: result.url, status: 'browser' });
         return finish(await this.finalize(result.url, { emit, hops }));
       }
-      throw new BypassError(result.message || 'The destination is behind a JavaScript gate.', 'NEEDS_BROWSER', 422);
+      const code = result.code === 'BROWSER_UNAVAILABLE' ? 'BROWSER_UNAVAILABLE' : result.code === 'CAPTCHA' ? 'CAPTCHA' : 'NO_DESTINATION';
+      throw new BypassError(result.message || 'The destination is behind a JavaScript gate.', code, 422);
     }
 
     // 6. Nothing to unwrap: a plain link is already the destination
