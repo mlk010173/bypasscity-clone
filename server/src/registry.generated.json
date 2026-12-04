@@ -1,0 +1,697 @@
+[
+ {
+  "name": "Linkvertise",
+  "domains": [
+   "linkvertise.com",
+   "linkvertise.download",
+   "link-center.net",
+   "link-target.net",
+   "link-hub.net",
+   "link-to.net",
+   "direct-link.net",
+   "file-link.net"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "BstShrt",
+  "domains": [
+   "bstshrt.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "BoostyLink",
+  "domains": [
+   "boostylink.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "bstlar.com",
+  "domains": [
+   "bstlar.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Mavenlinks",
+  "domains": [
+   "mavenlinks.vip"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "RazLinks",
+  "domains": [
+   "razlinks.com",
+   "www.razlinks.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "vplink.in",
+  "domains": [
+   "vplink.in"
+  ],
+  "kind": "adlink",
+  "comment": "VPlink article flow"
+ },
+ {
+  "name": "Cutty",
+  "domains": [
+   "cuty.io",
+   "cuttty.com"
+  ],
+  "kind": "adlink",
+  "comment": "cuty.io/cuttty.com ad-link resolver"
+ },
+ {
+  "name": "exe.io",
+  "domains": [
+   "exe.io",
+   "www.exe.io",
+   "exeygo.com",
+   "www.exeygo.com"
+  ],
+  "kind": "adlink",
+  "comment": "Residential browser resolver for exe.io/exeygo.com"
+ },
+ {
+  "name": "lockr.to",
+  "domains": [
+   "lockr.to",
+   "lockr.net",
+   "lockr.so"
+  ],
+  "kind": "adlink",
+  "comment": "Direct Lockr API resolver"
+ },
+ {
+  "name": "shrinkme.click",
+  "domains": [
+   "shrinkme.click",
+   "shrinkme.ink"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Quickgate",
+  "domains": [
+   "quickgate.top"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "LinkGec",
+  "domains": [
+   "linkgec.co"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "RedirectResolver",
+  "domains": [
+   "bestnsfw.site",
+   "directlinker.com",
+   "jpst.it",
+   "leaksbb.com",
+   "pasterlink.com",
+   "fresh-links.freshlinks-dde0.workers.dev",
+   "freshlink.de5.net",
+   "rinku.pro",
+   "spoo.me",
+   "up-to-down.net"
+  ],
+  "kind": "resolver",
+  "comment": ""
+ },
+ {
+  "name": "Sub2Get",
+  "domains": [
+   "sub2get.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Sub2Unlock.me",
+  "domains": [
+   "sub2unlock.me"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Lootlinks",
+  "domains": [
+   "loot-links.com",
+   "loot-link.com",
+   "lootlinks.co",
+   "lootlink.org",
+   "lootdest.org",
+   "linksloot.net",
+   "links-loot.com",
+   "lootdest.com",
+   "links.lootlabs.gg"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "AdFoc.us",
+  "domains": [
+   "adfoc.us"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Boost.ink",
+  "domains": [
+   "boost.ink",
+   "bst.gg",
+   "bst.wtf",
+   "booo.st"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "BoostFusedGT",
+  "domains": [
+   "boost.fusedgt.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "leasurepartment.xyz",
+  "domains": [
+   "leasurepartment.xyz"
+  ],
+  "kind": "paste",
+  "comment": ""
+ },
+ {
+  "name": "LetsBoost",
+  "domains": [
+   "letsboost.net"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "linkunlocker.com",
+  "domains": [
+   "linkunlocker.com",
+   "www.linkunlocker.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "link2unlock.com",
+  "domains": [
+   "link2unlock.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "mboost.me",
+  "domains": [
+   "mboost.me"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Rekonise",
+  "domains": [
+   "rekonise.com",
+   "rkns.link"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "shorte.st",
+  "domains": [
+   "shorte.st",
+   "sh.st",
+   "gestyy.com",
+   "destyy.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Sub2Unlock.com",
+  "domains": [
+   "sub2unlock.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Sub2Unlock.net",
+  "domains": [
+   "sub2unlock.net"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "v.gd",
+  "domains": [
+   "v.gd"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "dragonslayer",
+  "domains": [],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "egirls.wtf",
+  "domains": [
+   "egirls.wtf"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "tinyurl.com",
+  "domains": [
+   "tinyurl.com"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "bit.ly",
+  "domains": [
+   "bit.ly"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "is.gd",
+  "domains": [
+   "is.gd"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "rebrand.ly",
+  "domains": [
+   "rebrand.ly"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "empebau.eu",
+  "domains": [
+   "empebau.eu"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "socialwolvez.com",
+  "domains": [
+   "socialwolvez.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "sub1s.com",
+  "domains": [
+   "sub1s.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "tinylink.onl",
+  "domains": [
+   "tinylink.onl"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "google-url",
+  "domains": [
+   "google.com"
+  ],
+  "kind": "shortener",
+  "comment": ""
+ },
+ {
+  "name": "Justpaste.it Redirect",
+  "domains": [
+   "justpaste.it"
+  ],
+  "kind": "paste",
+  "comment": ""
+ },
+ {
+  "name": "SubFinal",
+  "domains": [
+   "subfinal.com",
+   "subtolink.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "Location Redirect",
+  "domains": [
+   "justpaster.lol"
+  ],
+  "kind": "resolver",
+  "comment": ""
+ },
+ {
+  "name": "Ad-Maven",
+  "domains": [
+   "ad-maven.com"
+  ],
+  "kind": "adlink",
+  "comment": ""
+ },
+ {
+  "name": "BaseResolver",
+  "domains": [],
+  "kind": "resolver",
+  "comment": ""
+ },
+ {
+  "name": "ParamsResolver",
+  "domains": [],
+  "kind": "resolver",
+  "comment": ""
+ },
+ {
+  "name": "aNotepad",
+  "domains": [
+   "anotepad.com",
+   "pt.anotepad.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pastebin",
+  "domains": [
+   "pastebin.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "PasteLua",
+  "domains": [
+   "pastelua.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pastelink",
+  "domains": [
+   "pastelink.net"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pastesite",
+  "domains": [
+   "pastesite.net"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Rentry",
+  "domains": [
+   "rentry.org",
+   "rentry.co"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Rentry.xyz",
+  "domains": [
+   "rentry.xyz"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "JustpasteIt",
+  "domains": [
+   "justpaste.it",
+   "jpst.it"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "EcoDevs",
+  "domains": [
+   "gopaste.link",
+   "getpaste.link",
+   "pastehill.com",
+   "spacebin.in",
+   "pastecanyon.com",
+   "freepaste.link",
+   "justetext.com",
+   "pastetoday.com",
+   "pastemega.com",
+   "expaste.com",
+   "pastemake.online",
+   "pastezone.site",
+   "pastemode.com",
+   "paskyk.com",
+   "mypastelink.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "ControlC",
+  "domains": [
+   "controlc.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Paste Work Ink",
+  "domains": [
+   "paste.work.ink"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "PrivateBin",
+  "domains": [
+   "paste.to"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "RazPaste",
+  "domains": [
+   "razpaste.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "PasterSo",
+  "domains": [
+   "paster.so"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Hastebin",
+  "domains": [
+   "hastebin.skyra.pw",
+   "hastebin.de"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Bstlar",
+  "domains": [
+   "bstlar.com"
+  ],
+  "kind": "adlink",
+  "comment": "paste service"
+ },
+ {
+  "name": "PasteDrop",
+  "domains": [
+   "paste-drop.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Leakutopia",
+  "domains": [
+   "leakutopia.click"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "LeaksLinks",
+  "domains": [
+   "leakslinks.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Goldpaster",
+  "domains": [
+   "goldpaster.pro"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pasteso",
+  "domains": [
+   "pasteso.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "LinkDirect",
+  "domains": [
+   "link-direct.xyz",
+   "link-direct.pro"
+  ],
+  "kind": "resolver",
+  "comment": "paste pages that can include an optional same-domain first stage"
+ },
+ {
+  "name": "n0paste",
+  "domains": [
+   "n0paste.eu"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "PasteFlash",
+  "domains": [
+   "pasteflash.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pastefy",
+  "domains": [
+   "pastefy.app"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pasteory",
+  "domains": [
+   "pasteory.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Pasteva",
+  "domains": [
+   "pasteva.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "PasteView",
+  "domains": [
+   "pasteview.com"
+  ],
+  "kind": "paste",
+  "comment": "public paste service"
+ },
+ {
+  "name": "Leaked.tools",
+  "domains": [
+   "leaked.tools"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Telegraph",
+  "domains": [
+   "telegra.ph",
+   "graph.org"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Thpaste",
+  "domains": [
+   "thpaste.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "Vaultlinks",
+  "domains": [
+   "vaultlinks.xyz"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ },
+ {
+  "name": "GitHub Gist",
+  "domains": [
+   "gist.github.com"
+  ],
+  "kind": "paste",
+  "comment": "paste service"
+ }
+]

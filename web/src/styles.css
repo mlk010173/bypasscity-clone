@@ -1,0 +1,95 @@
+:root {
+  --glow-1: #1971c2;
+  --glow-2: #1864ab;
+  --glow-3: #1c7ed6;
+}
+
+html, body, #root { min-height: 100%; }
+body { background-color: var(--mantine-color-body); }
+
+.logo { filter: invert(100%); }
+@media (prefers-color-scheme: light) { .logo { filter: none; } }
+
+/* hero input glow, same values as the original */
+.hero-glow {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: 0 0 50px var(--glow-1), 0 0 100px var(--glow-2), 0 0 200px var(--glow-2);
+  border-radius: 10px;
+  padding: 10px;
+  transition: box-shadow 0.5s ease;
+}
+.hero-glow:focus-within {
+  box-shadow: 0 0 60px var(--glow-3), 0 0 120px var(--glow-2), 0 0 220px var(--glow-2);
+}
+.hero-glow[data-error='true'] {
+  box-shadow: 0 0 40px #c92a2a, 0 0 90px #a61e1e, 0 0 160px #862e2e;
+}
+
+.hl {
+  color: #339af0;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: #20c997;
+  text-decoration-thickness: 2px;
+}
+
+.hero-title {
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(1.9rem, 6vw, 2.5rem);
+  letter-spacing: -1px;
+  margin-bottom: 0.625rem;
+}
+
+.gradient-btn {
+  background: linear-gradient(45deg, var(--mantine-color-indigo-filled) 0%, var(--mantine-color-cyan-filled) 100%) !important;
+  color: #fff !important;
+  border: none !important;
+}
+.gradient-btn:hover { filter: brightness(1.08); }
+
+.example-card { background-color: #213136; }
+
+.provider-scroll { max-height: 135px; overflow-y: auto; }
+@media (max-width: 62em) { .provider-scroll { max-height: 180px; } }
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85rem;
+  word-break: break-all;
+}
+
+.paste-body {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 46vh;
+  overflow: auto;
+  margin: 0;
+}
+.paste-body[data-wrap='false'] { white-space: pre; overflow-x: auto; }
+
+.cookie-card {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 300;
+  max-width: 340px;
+}
+@media (max-width: 40em) { .cookie-card { left: 12px; right: 12px; max-width: none; } }
+
+.step-row { font-size: 0.78rem; color: var(--mantine-color-dimmed); }
+.step-row[data-state='active'] { color: var(--mantine-color-blue-4); }
+
+a { color: inherit; }
+.hover-underline:hover { text-decoration: underline; }
+
+*:focus-visible { outline: 2px solid var(--mantine-color-blue-5); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-glow, .gradient-btn { transition: none !important; }
+}

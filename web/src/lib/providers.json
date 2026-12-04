@@ -1,0 +1,857 @@
+[
+ {
+  "id": "linkvertise",
+  "name": "Linkvertise",
+  "domains": [
+   "linkvertise.com",
+   "linkvertise.download",
+   "link-center.net",
+   "link-target.net",
+   "link-hub.net",
+   "link-to.net",
+   "direct-link.net",
+   "file-link.net"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "Public publisher API is closed; needs the headless engine."
+ },
+ {
+  "id": "bstshrt",
+  "name": "BstShrt",
+  "domains": [
+   "bstshrt.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Server-side page extraction."
+ },
+ {
+  "id": "boostylink",
+  "name": "BoostyLink",
+  "domains": [
+   "boostylink.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Server-side page extraction."
+ },
+ {
+  "id": "bstlar-com",
+  "name": "bstlar.com",
+  "domains": [
+   "bstlar.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Page extraction."
+ },
+ {
+  "id": "mavenlinks",
+  "name": "Mavenlinks",
+  "domains": [
+   "mavenlinks.vip"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Page extraction."
+ },
+ {
+  "id": "razlinks",
+  "name": "RazLinks",
+  "domains": [
+   "razlinks.com",
+   "www.razlinks.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Page extraction."
+ },
+ {
+  "id": "vplink-in",
+  "name": "vplink.in",
+  "domains": [
+   "vplink.in"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "Article flow, needs a browser."
+ },
+ {
+  "id": "cutty",
+  "name": "Cutty",
+  "domains": [
+   "cuty.io",
+   "cuttty.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "Ad-link resolver with JS gates."
+ },
+ {
+  "id": "exe-io",
+  "name": "exe.io",
+  "domains": [
+   "exe.io",
+   "www.exe.io",
+   "exeygo.com",
+   "www.exeygo.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "Residential browser resolver in the original."
+ },
+ {
+  "id": "lockr-to",
+  "name": "lockr.to",
+  "domains": [
+   "lockr.to",
+   "lockr.net",
+   "lockr.so"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Lockr direct resolver API."
+ },
+ {
+  "id": "shrinkme-click",
+  "name": "shrinkme.click",
+  "domains": [
+   "shrinkme.click",
+   "shrinkme.ink"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "quickgate",
+  "name": "Quickgate",
+  "domains": [
+   "quickgate.top"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "linkgec",
+  "name": "LinkGec",
+  "domains": [
+   "linkgec.co"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "redirectresolver",
+  "name": "RedirectResolver",
+  "domains": [
+   "bestnsfw.site",
+   "directlinker.com",
+   "jpst.it",
+   "leaksbb.com",
+   "pasterlink.com",
+   "fresh-links.freshlinks-dde0.workers.dev",
+   "freshlink.de5.net",
+   "rinku.pro",
+   "spoo.me",
+   "up-to-down.net"
+  ],
+  "kind": "resolver",
+  "tier": "browser",
+  "note": ""
+ },
+ {
+  "id": "sub2get",
+  "name": "Sub2Get",
+  "domains": [
+   "sub2get.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Form/JSON resolver."
+ },
+ {
+  "id": "sub2unlock-me",
+  "name": "Sub2Unlock.me",
+  "domains": [
+   "sub2unlock.me"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Form/JSON resolver."
+ },
+ {
+  "id": "lootlinks",
+  "name": "Lootlinks",
+  "domains": [
+   "loot-links.com",
+   "loot-link.com",
+   "lootlinks.co",
+   "lootlink.org",
+   "lootdest.org",
+   "linksloot.net",
+   "links-loot.com",
+   "lootdest.com",
+   "links.lootlabs.gg"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "LootLabs public link API."
+ },
+ {
+  "id": "adfoc-us",
+  "name": "AdFoc.us",
+  "domains": [
+   "adfoc.us"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Destination embedded in the landing page."
+ },
+ {
+  "id": "boost-ink",
+  "name": "Boost.ink",
+  "domains": [
+   "boost.ink",
+   "bst.gg",
+   "bst.wtf",
+   "booo.st"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "boostfusedgt",
+  "name": "BoostFusedGT",
+  "domains": [
+   "boost.fusedgt.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "leasurepartment-xyz",
+  "name": "leasurepartment.xyz",
+  "domains": [
+   "leasurepartment.xyz"
+  ],
+  "kind": "paste",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "letsboost",
+  "name": "LetsBoost",
+  "domains": [
+   "letsboost.net"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "linkunlocker-com",
+  "name": "linkunlocker.com",
+  "domains": [
+   "linkunlocker.com",
+   "www.linkunlocker.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "link2unlock-com",
+  "name": "link2unlock.com",
+  "domains": [
+   "link2unlock.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "mboost-me",
+  "name": "mboost.me",
+  "domains": [
+   "mboost.me"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "rekonise",
+  "name": "Rekonise",
+  "domains": [
+   "rekonise.com",
+   "rkns.link"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Rekonise social-unlock API."
+ },
+ {
+  "id": "shorte-st",
+  "name": "shorte.st",
+  "domains": [
+   "shorte.st",
+   "sh.st",
+   "gestyy.com",
+   "destyy.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "Token protected, needs the headless engine."
+ },
+ {
+  "id": "sub2unlock-com",
+  "name": "Sub2Unlock.com",
+  "domains": [
+   "sub2unlock.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Form/JSON resolver."
+ },
+ {
+  "id": "sub2unlock-net",
+  "name": "Sub2Unlock.net",
+  "domains": [
+   "sub2unlock.net"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Form/JSON resolver."
+ },
+ {
+  "id": "v-gd",
+  "name": "v.gd",
+  "domains": [
+   "v.gd"
+  ],
+  "kind": "shortener",
+  "tier": "direct",
+  "note": "Plain redirect + expand API."
+ },
+ {
+  "id": "dragonslayer",
+  "name": "dragonslayer",
+  "domains": [],
+  "kind": "adlink",
+  "tier": "unsupported",
+  "note": "No public entry point."
+ },
+ {
+  "id": "egirls-wtf",
+  "name": "egirls.wtf",
+  "domains": [
+   "egirls.wtf"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "tinyurl-com",
+  "name": "tinyurl.com",
+  "domains": [
+   "tinyurl.com"
+  ],
+  "kind": "shortener",
+  "tier": "direct",
+  "note": "Plain redirect."
+ },
+ {
+  "id": "bit-ly",
+  "name": "bit.ly",
+  "domains": [
+   "bit.ly"
+  ],
+  "kind": "shortener",
+  "tier": "direct",
+  "note": "Plain redirect."
+ },
+ {
+  "id": "is-gd",
+  "name": "is.gd",
+  "domains": [
+   "is.gd"
+  ],
+  "kind": "shortener",
+  "tier": "direct",
+  "note": "Plain redirect + expand API."
+ },
+ {
+  "id": "rebrand-ly",
+  "name": "rebrand.ly",
+  "domains": [
+   "rebrand.ly"
+  ],
+  "kind": "shortener",
+  "tier": "direct",
+  "note": "Plain redirect."
+ },
+ {
+  "id": "empebau-eu",
+  "name": "empebau.eu",
+  "domains": [
+   "empebau.eu"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "socialwolvez-com",
+  "name": "socialwolvez.com",
+  "domains": [
+   "socialwolvez.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "sub1s-com",
+  "name": "sub1s.com",
+  "domains": [
+   "sub1s.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "tinylink-onl",
+  "name": "tinylink.onl",
+  "domains": [
+   "tinylink.onl"
+  ],
+  "kind": "shortener",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "google-url",
+  "name": "google-url",
+  "domains": [
+   "google.com"
+  ],
+  "kind": "shortener",
+  "tier": "direct",
+  "note": "Plain redirect."
+ },
+ {
+  "id": "justpaste-it-redirect",
+  "name": "Justpaste.it Redirect",
+  "domains": [
+   "justpaste.it"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "Paste extraction."
+ },
+ {
+  "id": "subfinal",
+  "name": "SubFinal",
+  "domains": [
+   "subfinal.com",
+   "subtolink.com"
+  ],
+  "kind": "adlink",
+  "tier": "server",
+  "note": "Form/JSON resolver."
+ },
+ {
+  "id": "location-redirect",
+  "name": "Location Redirect",
+  "domains": [
+   "justpaster.lol"
+  ],
+  "kind": "resolver",
+  "tier": "direct",
+  "note": "Generic redirect."
+ },
+ {
+  "id": "ad-maven",
+  "name": "Ad-Maven",
+  "domains": [
+   "ad-maven.com"
+  ],
+  "kind": "adlink",
+  "tier": "browser",
+  "note": "JS gates."
+ },
+ {
+  "id": "baseresolver",
+  "name": "BaseResolver",
+  "domains": [],
+  "kind": "resolver",
+  "tier": "browser",
+  "note": ""
+ },
+ {
+  "id": "paramsresolver",
+  "name": "ParamsResolver",
+  "domains": [],
+  "kind": "resolver",
+  "tier": "browser",
+  "note": ""
+ },
+ {
+  "id": "anotepad",
+  "name": "aNotepad",
+  "domains": [
+   "anotepad.com",
+   "pt.anotepad.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pastebin",
+  "name": "Pastebin",
+  "domains": [
+   "pastebin.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pastelua",
+  "name": "PasteLua",
+  "domains": [
+   "pastelua.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pastelink",
+  "name": "Pastelink",
+  "domains": [
+   "pastelink.net"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pastesite",
+  "name": "Pastesite",
+  "domains": [
+   "pastesite.net"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "rentry",
+  "name": "Rentry",
+  "domains": [
+   "rentry.org",
+   "rentry.co"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "rentry-xyz",
+  "name": "Rentry.xyz",
+  "domains": [
+   "rentry.xyz"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "justpasteit",
+  "name": "JustpasteIt",
+  "domains": [
+   "justpaste.it",
+   "jpst.it"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "ecodevs",
+  "name": "EcoDevs",
+  "domains": [
+   "gopaste.link",
+   "getpaste.link",
+   "pastehill.com",
+   "spacebin.in",
+   "pastecanyon.com",
+   "freepaste.link",
+   "justetext.com",
+   "pastetoday.com",
+   "pastemega.com",
+   "expaste.com",
+   "pastemake.online",
+   "pastezone.site",
+   "pastemode.com",
+   "paskyk.com",
+   "mypastelink.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "controlc",
+  "name": "ControlC",
+  "domains": [
+   "controlc.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "paste-work-ink",
+  "name": "Paste Work Ink",
+  "domains": [
+   "paste.work.ink"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "privatebin",
+  "name": "PrivateBin",
+  "domains": [
+   "paste.to"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "razpaste",
+  "name": "RazPaste",
+  "domains": [
+   "razpaste.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pasterso",
+  "name": "PasterSo",
+  "domains": [
+   "paster.so"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "hastebin",
+  "name": "Hastebin",
+  "domains": [
+   "hastebin.skyra.pw",
+   "hastebin.de"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "bstlar",
+  "name": "Bstlar",
+  "domains": [
+   "bstlar.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pastedrop",
+  "name": "PasteDrop",
+  "domains": [
+   "paste-drop.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "leakutopia",
+  "name": "Leakutopia",
+  "domains": [
+   "leakutopia.click"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "leakslinks",
+  "name": "LeaksLinks",
+  "domains": [
+   "leakslinks.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "goldpaster",
+  "name": "Goldpaster",
+  "domains": [
+   "goldpaster.pro"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pasteso",
+  "name": "Pasteso",
+  "domains": [
+   "pasteso.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "linkdirect",
+  "name": "LinkDirect",
+  "domains": [
+   "link-direct.xyz",
+   "link-direct.pro"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste pages that can include an optional same-domain first stage"
+ },
+ {
+  "id": "n0paste",
+  "name": "n0paste",
+  "domains": [
+   "n0paste.eu"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pasteflash",
+  "name": "PasteFlash",
+  "domains": [
+   "pasteflash.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pastefy",
+  "name": "Pastefy",
+  "domains": [
+   "pastefy.app"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pasteory",
+  "name": "Pasteory",
+  "domains": [
+   "pasteory.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pasteva",
+  "name": "Pasteva",
+  "domains": [
+   "pasteva.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "pasteview",
+  "name": "PasteView",
+  "domains": [
+   "pasteview.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "public paste service"
+ },
+ {
+  "id": "leaked-tools",
+  "name": "Leaked.tools",
+  "domains": [
+   "leaked.tools"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "telegraph",
+  "name": "Telegraph",
+  "domains": [
+   "telegra.ph",
+   "graph.org"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "thpaste",
+  "name": "Thpaste",
+  "domains": [
+   "thpaste.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "vaultlinks",
+  "name": "Vaultlinks",
+  "domains": [
+   "vaultlinks.xyz"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ },
+ {
+  "id": "github-gist",
+  "name": "GitHub Gist",
+  "domains": [
+   "gist.github.com"
+  ],
+  "kind": "paste",
+  "tier": "server",
+  "note": "paste service"
+ }
+]

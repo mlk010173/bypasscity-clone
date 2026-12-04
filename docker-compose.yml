@@ -1,0 +1,10 @@
+services:
+  bypasscity:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      - REQUIRE_POW=false
+      - CORS_ORIGINS=*
+      - RATE_MAX=60
+    restart: unless-stopped
